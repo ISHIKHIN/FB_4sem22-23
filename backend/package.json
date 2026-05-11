@@ -1,0 +1,15 @@
+{
+  "name": "load-balancing-backend",
+  "version": "1.0.0",
+  "description": "Backend server for load balancing demonstration",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "keywords": ["load-balancing", "nginx", "docker"],
+  "author": "",
+  "license": "MIT"
+}
